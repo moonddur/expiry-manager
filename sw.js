@@ -1,4 +1,4 @@
-const CACHE='expiry-manager-shell-v13';
+const CACHE='expiry-manager-shell-v14';
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'].map(x=>new URL(x,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS))));
