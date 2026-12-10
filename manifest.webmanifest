@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "편의점 선도관리",
+  "short_name": "선도관리",
+  "lang": "ko",
+  "description": "상품별 소비기한과 바코드 관리",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#11645e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
